@@ -2,7 +2,7 @@
 
 A Python-based bedtime story creator designed for children ages 5 to 10.  
 The system uses a **storyteller LLM**, a **judge LLM**, and an **automated revision loop** to improve story quality, safety, and readability.  
-Built as part of the **Hippocratic AI Coding Assignment**.
+
 
 ---
 
